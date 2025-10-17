@@ -1,0 +1,91 @@
+{
+  "data_asset_type": null,
+  "expectation_suite_name": "products_quality_suite",
+  "expectations": [
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "column": "ProductID"
+      },
+      "meta": {
+        "etsi_section": "5.1",
+        "formula": "C = (Non-null values / Total values) \u00d7 100",
+        "metric": "Completeness"
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "column": "ProductName"
+      },
+      "meta": {
+        "etsi_section": "5.1",
+        "formula": "C = (Non-null values / Total values) \u00d7 100",
+        "metric": "Completeness"
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "column": "ListedWeight_kg"
+      },
+      "meta": {
+        "etsi_section": "5.1",
+        "formula": "C = (Non-null values / Total values) \u00d7 100",
+        "metric": "Completeness"
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "column": "TrueWeight_kg"
+      },
+      "meta": {
+        "etsi_section": "5.1",
+        "formula": "C = (Non-null values / Total values) \u00d7 100",
+        "metric": "Completeness"
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "column": "IsAccurate"
+      },
+      "meta": {
+        "etsi_section": "5.1",
+        "formula": "C = (Non-null values / Total values) \u00d7 100",
+        "metric": "Completeness"
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_between",
+      "kwargs": {
+        "column": "ListedWeight_kg",
+        "max_value": 100,
+        "min_value": 0
+      },
+      "meta": {
+        "etsi_section": "5.4",
+        "formula": "Accuracy Rate = (Correct values / Total values) \u00d7 100",
+        "metric": "Accuracy"
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_between",
+      "kwargs": {
+        "column": "TrueWeight_kg",
+        "max_value": 100,
+        "min_value": 0
+      },
+      "meta": {
+        "etsi_section": "5.4",
+        "formula": "Accuracy Rate = (Correct values / Total values) \u00d7 100",
+        "metric": "Accuracy"
+      }
+    }
+  ],
+  "ge_cloud_id": null,
+  "meta": {
+    "great_expectations_version": "0.18.12"
+  }
+}
